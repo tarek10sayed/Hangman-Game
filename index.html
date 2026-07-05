@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="my icon.ico" type="image/x-icon">
+    <title>Hangman Game</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="game-info">
+            <div class="game-name">Hangman Game</div>
+            <div class="category">
+                Word From : <span></span>
+            </div>
+        </div>
+        <hr>
+        <div class="row">
+            <div class="hangman-draw">
+                <div class="the-draw">
+
+                    <div class="the-stand"></div>
+                    <div class="the-hang"></div>
+                    <div class="the-rope"></div>
+                    <div class="the-man">
+                        <div class="head"><span class="mouse"></span></div>
+                        <div class="body"></div>
+                        <div class="hands"></div>
+                        <div class="legs"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="letters"></div>
+        </div>
+        <hr>
+        <div class="letters-guess"></div>
+    </div>
+    <audio src="SuccessSound.mp3" id="success"></audio>
+    <audio src="WrongLetter.mp3" id="wrong"></audio>
+    <audio src="Loser.mp3" id="loser"></audio>
+    <audio src="Winner.mp3" id="winner"></audio>
+</body>
+<script src="main.js"></script>
+
+</html>
